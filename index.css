@@ -1,0 +1,116 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; /* A helpful reset for consistent sizing */
+}
+
+body {
+    background-color: hsl(217, 54%, 11%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; /* Centers content vertically on the screen */
+    font-family: 'Outfit', sans-serif; /* Example font */
+}
+
+.container {
+    background-color: hsl(216, 50%, 16%);
+    width: 280px; /* Slightly adjusted width for better proportions */
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column; /* Stacks children vertically */
+    gap: 15px; /* Adds space between children */
+}
+
+.image-container {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.image {
+    width: 100%;
+    display: block; 
+
+}
+
+h1 {
+    color: hsl(0, 0%, 100%);
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+p {
+    color: hsl(215, 32%, 27%);
+    font-size: 15px;
+    line-height: 1.5; /* Improves readability */
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ethereum {
+    display: flex;
+    align-items: center;
+    color: hsl(178, 100%, 50%); /* Use a different color for better contrast */
+    font-size: 14px;
+}
+
+.ethereum img {
+    margin-right: 5px;
+}
+
+.time-left {
+    display: flex;
+    align-items: center;
+    color: hsl(215, 51%, 70%);
+    font-size: 14px;
+}
+
+.time-left img {
+    margin-right: 5px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid hsl(215, 32%, 27%);
+    margin: 10px 0;
+}
+
+.creator {
+    display: flex;
+    align-items: center;
+}
+
+.avatar {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    border: 1px solid white;
+    margin-right: 15px;
+}
+
+.creator p {
+    color: hsl(215, 51%, 70%);
+}
+
+.creator span {
+    color: white;
+    margin-left: 5px;
+}
+
+ h1:hover {
+  color: aqua;
+}
+
+
+ .foot:hover {
+  color:  aqua;
+}
+.image:hover {
+  filter: hue-rotate(180deg) brightness(1.2) saturate(1.5);
+}
